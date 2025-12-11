@@ -39,7 +39,7 @@ userSchema.methods = {
         return await bcrypt.compare(plainPassword, this.password)  //compare between normal password with encrypted password
     },
     generateJWTToken: async function(){
-        return await jwt.sign({id: this._id, email: this.email}, "suraj@123", );  //here suraj@123 is secret key and it can be different and it should be unique.
+        return await jwt.sign({id: this._id, email: this.email}, "surajKumar@123", );  //here suraj@123 is secret key and it can be different and it should be unique.
          
     },
 };
