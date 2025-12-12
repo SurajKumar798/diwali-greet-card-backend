@@ -11,7 +11,7 @@ dotenv.config();
 const app = express();
 
 app.use(cors({
-    origin: ["http://localhost:5173", "https://diwali-greet-card-frontend.netlify.app/"],
+    origin:  "http://localhost:5173",
     credentials: true,  //allow cookies
 }));
 app.use(express.json());
