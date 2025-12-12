@@ -11,7 +11,7 @@ dotenv.config();
 const app = express();
 
 app.use(cors({
-    origin: "http://localhost:5173",
+    origin: ["http://localhost:5173", "https://diwali-greet-card-frontend.netlify.app/"],
     credentials: true,  //allow cookies
 }));
 app.use(express.json());
@@ -26,7 +26,7 @@ app.get('/hello', (req, res)=>{
 })
 const PORT = process.env.PORT || 4000;
 
-mongoose.connect('mongodb://localhost:27017/diwali-greet-card-backend', {
+mongoose.connect(process.env.MONGODB_URL, {
     useNewUrlParser: true,
     useUnifiedTopology: true
 })
